@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZORVEX CLIP</string>
+    <string name="brand_tagline">ওয়াটারমার্ক ছাড়া ভিডিও, ছবি ও অডিও ডাউনলোডার</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_downloads">ডাউনলোড</string>
+    <string name="nav_music">মিউজিক</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_playback">মিউজিক প্লেব্যাক</string>
+    <string name="notification_channel_playback_desc">ZORVEX CLIP অডিও প্লেব্যাক কন্ট্রোল</string>
+    <string name="notification_channel_downloads">মিডিয়া ডাউনলোড</string>
+    <string name="notification_channel_downloads_desc">ভিডিও, ছবি ও অডিও ডাউনলোডের অগ্রগতি</string>
+
+    <!-- Home Screen -->
+    <string name="home_hero_badge">স্টুডিও ডাউনলোডার</string>
+    <string name="home_hero_title">এইচডি কোয়ালিটিতে টিকটক ক্লিপ নিন</string>
+    <string name="home_hero_subtitle">ওয়াটারমার্ক ছাড়া ভিডিও, স্লাইডশো ছবি এবং MP3 অডিও সরাসরি ফোনে সংরক্ষণ করুন।</string>
+    <string name="home_input_hint">টিকটক ভিডিও বা ছবির লিংক পেস্ট করুন...</string>
+    <string name="home_btn_paste">পেস্ট</string>
+    <string name="home_btn_fetch">ক্লিপ আনুন</string>
+    <string name="home_fetching">মিডিয়ার তথ্য আনা হচ্ছে...</string>
+    <string name="home_feature_hd">HD ভিডিও</string>
+    <string name="home_feature_photos">স্লাইডশো</string>
+    <string name="home_feature_mp3">MP3 অডিও</string>
+    <string name="home_recent_title">আনা ক্লিপসমূহ</string>
+    <string name="home_clear_hint">লিংক মুছুন</string>
+    <string name="home_empty_title">শুরু করতে প্রস্তুত</string>
+    <string name="home_empty_subtitle">টিকটক থেকে লিংক কপি করে পেস্ট বাটনে ট্যাপ করুন অথবা সরাসরি শেয়ার করুন।</string>
+    <string name="home_clipboard_empty">ক্লিপবোর্ডে কোনো লেখা নেই</string>
+    <string name="home_link_detected">ক্লিপবোর্ডে টিকটক লিংক পাওয়া গেছে</string>
+
+    <!-- Video Item Actions -->
+    <string name="action_download_hd">HD ডাউনলোড</string>
+    <string name="action_download_video">ভিডিও ডাউনলোড</string>
+    <string name="action_download_images">%1$d টি ছবি সেভ</string>
+    <string name="action_download_mp3">MP3 সেভ</string>
+    <string name="action_play_audio">অডিও চালান</string>
+    <string name="action_remove">সরান</string>
+    <string name="badge_hd">HD</string>
+    <string name="badge_slideshow">স্লাইডশো</string>
+    <string name="badge_no_watermark">নো WM</string>
+    <string name="toast_download_started">ডাউনলোড শুরু হয়েছে — ডাউনলোড ট্যাবে দেখুন</string>
+    <string name="toast_audio_queued">মিউজিক প্লেয়ারে অডিও চালু হচ্ছে</string>
+
+    <!-- Downloads Screen -->
+    <string name="downloads_title">ডাউনলোড</string>
+    <string name="downloads_subtitle">%1$d টি আইটেম সংরক্ষিত ও কিউতে</string>
+    <string name="downloads_clear_completed">সম্পন্ন মুছুন</string>
+    <string name="filter_all">সব</string>
+    <string name="filter_videos">ভিডিও</string>
+    <string name="filter_images">ছবি</string>
+    <string name="filter_music">মিউজিক</string>
+    <string name="status_queued">অপেক্ষমাণ</string>
+    <string name="status_downloading">ডাউনলোড হচ্ছে %1$d%%</string>
+    <string name="status_downloading_unknown">ডাউনলোড হচ্ছে...</string>
+    <string name="status_completed">সংরক্ষিত</string>
+    <string name="status_failed">ব্যর্থ</string>
+    <string name="action_open">খুলুন</string>
+    <string name="action_share">শেয়ার</string>
+    <string name="action_retry">আবার চেষ্টা</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="downloads_empty_title">এখনও কোনো ডাউনলোড নেই</string>
+    <string name="downloads_empty_subtitle">আপনার সেভ করা HD ভিডিও, ছবি এবং MP3 অডিও এখানে দেখা যাবে।</string>
+    <string name="toast_no_app_to_open">ফাইলটি খোলার মতো কোনো অ্যাপ পাওয়া যায়নি</string>
+    <string name="toast_deleted">আইটেম মুছে ফেলা হয়েছে</string>
+    <string name="toast_cleared_completed">সম্পন্ন এন্ট্রিগুলো মুছে ফেলা হয়েছে</string>
+
+    <!-- Music Screen -->
+    <string name="music_title">মিউজিক প্লেয়ার</string>
+    <string name="music_subtitle">Media3 ExoPlayer দ্বারা চালিত</string>
+    <string name="music_now_playing_label">এখন চলছে</string>
+    <string name="music_no_track">শুনতে একটি ট্র্যাক নির্বাচন করুন</string>
+    <string name="music_no_artist">লাইব্রেরি তৈরি করতে ক্লিপ আনুন বা MP3 সেভ করুন</string>
+    <string name="music_queue_title">অডিও লাইব্রেরি</string>
+    <string name="music_badge_offline">অফলাইন</string>
+    <string name="music_badge_stream">স্ট্রিম</string>
+    <string name="music_empty_title">আপনার লাইব্রেরি ফাঁকা</string>
+    <string name="music_empty_subtitle">হোম থেকে যেকোনো টিকটক ক্লিপ আনুন অথবা অফলাইনে শোনার জন্য MP3 সেভ করুন।</string>
+    <string name="mini_player_expand">মিউজিক প্লেয়ার খুলুন</string>
+    <string name="mini_player_dismiss">মিনি প্লেয়ার বন্ধ করুন</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_subtitle">ভাষা, থিম এবং ডাউনলোড কাস্টমাইজ করুন</string>
+    <string name="settings_section_general">পছন্দসমূহ</string>
+    <string name="settings_language_title">ভাষা</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_bn">বাংলা</string>
+    <string name="settings_theme_title">থিম</string>
+    <string name="settings_theme_dark">ডার্ক</string>
+    <string name="settings_theme_light">লাইট</string>
+    <string name="settings_theme_system">সিস্টেম</string>
+    <string name="settings_hd_title">HD কোয়ালিটি অগ্রাধিকার</string>
+    <string name="settings_hd_desc">সম্ভব হলে স্বয়ংক্রিয়ভাবে সর্বোচ্চ রেজোলিউশনের ভিডিও ডাউনলোড করুন।</string>
+    <string name="settings_section_storage">স্টোরেজ ও ফাইল</string>
+    <string name="settings_storage_usage_title">স্টোরেজ ব্যবহার</string>
+    <string name="settings_storage_calculating">স্টোরেজ হিসাব হচ্ছে…</string>
+    <string name="settings_storage_summary">%1$d টি সংরক্ষিত ফাইল • %2$s ক্যাশ</string>
+    <string name="storage_label_videos">ভিডিও</string>
+    <string name="storage_label_audio">অডিও</string>
+    <string name="storage_label_images">ছবি</string>
+    <string name="storage_file_count">%1$d টি ফাইল</string>
+    <string name="settings_folder_title">সংরক্ষণের জায়গা</string>
+    <string name="settings_cache_title">অ্যাপ ক্যাশ</string>
+    <string name="settings_cache_desc">বর্তমানে ব্যবহৃত: %1$s</string>
+    <string name="settings_btn_clear_cache">পরিষ্কার</string>
+    <string name="settings_btn_clear_cache_full">ক্যাশ পরিষ্কার করুন</string>
+    <string name="settings_clear_cache_note">শুধুমাত্র অস্থায়ী ক্যাশ মুছবে — ডাউনলোড করা ফাইল নিরাপদ থাকবে।</string>
+    <string name="toast_cache_cleared">ক্যাশ পরিষ্কার করা হয়েছে</string>
+    <string name="toast_cache_freed">%1$s ক্যাশ মুক্ত করা হয়েছে</string>
+    <string name="settings_section_about">অ্যাপ সম্পর্কে</string>
+    <string name="settings_version_title">ZORVEX CLIP</string>
+    <string name="settings_version_desc">সংস্করণ %1$s • Java ও XML আর্কিটেকচার</string>
+    <string name="settings_storage_note">Android Scoped Storage ব্যবহার করে — কোনো অতিরিক্ত গ্যালারি অনুমতি লাগে না।</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_app_logo">ZORVEX CLIP লোগো</string>
+    <string name="cd_thumbnail">মিডিয়া থাম্বনেইল</string>
+    <string name="cd_avatar">ক্রিয়েটর অবতার</string>
+    <string name="cd_play_pause">অডিও চালান বা থামান</string>
+    <string name="cd_previous">আগের ট্র্যাক</string>
+    <string name="cd_next">পরের ট্র্যাক</string>
+    <string name="cd_shuffle">শাফেল টগল করুন</string>
+    <string name="cd_repeat">রিপিট মোড পরিবর্তন করুন</string>
+    <string name="cd_album_art">অ্যালবাম কভার আর্ট</string>
+    <string name="cd_back">ফিরে যান</string>
+
+    <!-- Link History -->
+    <string name="nav_history">হিস্ট্রি</string>
+    <string name="home_history_title">লিংক হিস্ট্রি</string>
+    <string name="home_history_clear">সব মুছুন</string>
+    <string name="history_subtitle">%1$d টি সংরক্ষিত লিংক</string>
+    <string name="history_subtitle_filtered">%2$d টির মধ্যে %1$d টি লিংক</string>
+    <string name="history_search_hint">শিরোনাম, ক্রিয়েটর বা লিংক দিয়ে খুঁজুন...</string>
+    <string name="history_clear_search">সার্চ মুছুন</string>
+    <string name="filter_slideshows">স্লাইডশো</string>
+    <string name="history_no_results_title">কোনো মিল পাওয়া যায়নি</string>
+    <string name="history_no_results_subtitle">অন্য কোনো শব্দ দিয়ে খুঁজুন অথবা ফিল্টার পরিষ্কার করুন।</string>
+    <string name="history_empty_title">এখনও কোনো হিস্ট্রি নেই</string>
+    <string name="history_empty_subtitle">আপনার আনা প্রতিটি টিকটক লিংক এখানে সংরক্ষিত থাকবে যেন সহজেই আবার ডাউনলোড করতে পারেন।</string>
+    <string name="toast_history_cleared">লিংক হিস্ট্রি মুছে ফেলা হয়েছে</string>
+
+    <!-- Thumbnail Viewer & Download -->
+    <string name="thumb_preview_title">ভিডিও থাম্বনেইল</string>
+    <string name="action_view_thumb">থাম্ব দেখুন</string>
+    <string name="action_save_thumb">থাম্ব সেভ</string>
+    <string name="action_download_thumb">থাম্বনেইল ডাউনলোড</string>
+    <string name="action_close">বন্ধ করুন</string>
+    <string name="toast_thumb_download_started">থাম্বনেইল সেভ হচ্ছে — ডাউনলোড ট্যাবে দেখুন</string>
+
+    <!-- Video Player (ExoPlayer) -->
+    <string name="action_watch_video">ভিডিও দেখুন</string>
+    <string name="preview_label_instant">তাৎক্ষণিক প্রিভিউ</string>
+    <string name="player_label_online">অনলাইন স্ট্রিম</string>
+    <string name="player_label_offline">ফোনে সংরক্ষিত</string>
+    <string name="player_error_missing_url">ভিডিও লিংক পাওয়া যায়নি।</string>
+    <string name="player_error_playback">ভিডিও চালানো যায়নি (%1$s)</string>
+
+    <!-- In-App Media Viewer & Playback -->
+    <string name="action_play">চালান</string>
+    <string name="action_view">দেখুন</string>
+    <string name="image_viewer_counter">%1$d / %2$d</string>
+    <string name="image_viewer_error">ছবিটি লোড করা যায়নি।</string>
+    <string name="toast_media_unavailable">এই মিডিয়া ফাইলটি পাওয়া যায়নি।</string>
+
+    <!-- Audio Equalizer -->
+    <string name="eq_dialog_title">অডিও ইকুয়ালাইজার</string>
+    <string name="eq_open_cd">অডিও ইকুয়ালাইজার খুলুন</string>
+    <string name="eq_toggle_cd">ইকুয়ালাইজার চালু বা বন্ধ করুন</string>
+    <string name="eq_presets_label">প্রিসেট প্রোফাইল</string>
+    <string name="eq_preset_flat">ফ্ল্যাট</string>
+    <string name="eq_preset_bass_boost">ব্যাস বুস্ট</string>
+    <string name="eq_preset_pop">পপ</string>
+    <string name="eq_preset_classical">ক্লাসিক্যাল</string>
+    <string name="eq_preset_custom">কাস্টম</string>
+    <string name="eq_status_off">বন্ধ • সাধারণ অডিও</string>
+    <string name="eq_status_active">সক্রিয় • %1$s</string>
+    <string name="eq_bass_boost_slider">ব্যাস বুস্ট</string>
+    <string name="eq_action_reset">রিসেট</string>
+    <string name="eq_action_done">সম্পন্ন</string>
+
+    <!-- About & Connect -->
+    <string name="settings_section_about_connect">অ্যাপ ও যোগাযোগ</string>
+    <string name="connect_privacy_policy">গোপনীয়তা নীতি</string>
+    <string name="connect_website">অফিশিয়াল ওয়েবসাইট</string>
+    <string name="connect_telegram">টেলিগ্রাম</string>
+    <string name="connect_email">ইমেইল সাপোর্ট</string>
+    <string name="connect_github">গিটহাব</string>
+    <string name="connect_about_app">ZORVEX CLIP সম্পর্কে</string>
+    <string name="connect_app_version">অ্যাপ সংস্করণ</string>
+    <string name="cd_external_link">বাহ্যিক লিংক খুলবে</string>
+
+    <!-- Social Media Screen -->
+    <string name="social_screen_title">অফিশিয়াল সোশ্যাল মিডিয়া</string>
+    <string name="social_desc_website">ঘোষণা, গাইড এবং অ্যাপ আপডেটের জন্য অফিশিয়াল ZORVEX পোর্টালে যান।</string>
+    <string name="social_desc_github">GitHub-এ অফিশিয়াল ZORVEX রিপোজিটরি, রিলিজ ও আপডেট দেখুন।</string>
+    <string name="social_desc_telegram">খবর ও দ্রুত সহায়তার জন্য অফিশিয়াল টেলিগ্রাম কমিউনিটিতে যোগ দিন।</string>
+    <string name="social_desc_email">আপনার ডিফল্ট ইমেইল অ্যাপের মাধ্যমে সরাসরি আমাদের সাপোর্ট টিমে যোগাযোগ করুন।</string>
+    <string name="social_coming_soon">অফিশিয়াল লিংক এখনও যুক্ত করা হয়নি</string>
+    <string name="social_status_pending">শীঘ্রই</string>
+    <string name="social_footer_note">এখানে শুধুমাত্র যাচাইকৃত অফিশিয়াল ZORVEX চ্যানেলগুলো দেখানো হয়েছে।</string>
+
+    <!-- About Screen -->
+    <string name="about_screen_title">ZORVEX CLIP সম্পর্কে</string>
+    <string name="about_tagline">Download. Discover. Enjoy.</string>
+    <string name="about_version_badge">সংস্করণ %1$s</string>
+    <string name="about_description">ZORVEX CLIP একটি মাল্টিমিডিয়া ইউটিলিটি যা ভিডিও থাম্বনেইল প্রিভিউ, উপলব্ধ অডিও স্ট্রিম এবং অনুমোদিত মিডিয়া ডাউনলোড পরিচালনায় সহায়তা করে।</string>
+    <string name="about_section_developer">ডেভেলপার তথ্য</string>
+    <string name="about_label_developer">ডেভেলপার</string>
+    <string name="about_label_version">অ্যাপ সংস্করণ</string>
+    <string name="about_affiliation_note">ZORVEX CLIP একটি স্বতন্ত্র ইউটিলিটি এবং এটি TikTok বা ByteDance Ltd.-এর সাথে সংশ্লিষ্ট বা অনুমোদিত নয়।</string>
+    <string name="about_section_links">লিংক ও আইনগত তথ্য</string>
+    <string name="about_social_links">সোশ্যাল মিডিয়া লিংক</string>
+    <string name="about_social_links_desc">ওয়েবসাইট, গিটহাব, টেলিগ্রাম ও সাপোর্ট</string>
+    <string name="about_privacy_desc">আপনার লিংক, ফাইল ও সেটিংস কীভাবে ব্যবহৃত হয় তা জানুন</string>
+
+    <!-- Email Subjects & Safe Link Toasts -->
+    <string name="email_support_subject">ZORVEX CLIP সাপোর্ট অনুরোধ</string>
+    <string name="email_privacy_subject">ZORVEX CLIP গোপনীয়তা বিষয়ক প্রশ্ন</string>
+    <string name="toast_link_not_configured">এই অফিশিয়াল লিংকটি এখনও যুক্ত করা হয়নি।</string>
+    <string name="toast_telegram_not_configured">অফিশিয়াল টেলিগ্রাম লিংক এখনও যুক্ত করা হয়নি।</string>
+    <string name="toast_email_not_configured">অফিশিয়াল সাপোর্ট ইমেইল এখনও যুক্ত করা হয়নি।</string>
+    <string name="toast_privacy_url_not_configured">অনলাইন গোপনীয়তা নীতির লিংক এখনও প্রকাশিত হয়নি। আপনি এখানেই সম্পূর্ণ নীতিটি পড়তে পারেন।</string>
+    <string name="toast_no_browser_app">এই লিংক খোলার মতো কোনো ব্রাউজার পাওয়া যায়নি।</string>
+    <string name="toast_no_email_app">এই ডিভাইসে কোনো ইমেইল অ্যাপ পাওয়া যায়নি।</string>
+
+    <!-- Privacy Policy Screen (14 Sections) -->
+    <string name="privacy_title">গোপনীয়তা নীতি</string>
+    <string name="privacy_badge">স্বচ্ছতা ও গোপনীয়তা</string>
+    <string name="privacy_last_updated">সর্বশেষ হালনাগাদ: %1$s</string>
+    <string name="privacy_header_note">এই গোপনীয়তা নীতিতে ZORVEX CLIP কীভাবে জমা দেওয়া লিংক, লোকাল স্টোরেজ, অনুমতি এবং তৃতীয় পক্ষের API প্রক্রিয়া করে তা সঠিকভাবে ব্যাখ্যা করা হয়েছে।</string>
+    <string name="privacy_links_heading">অফিশিয়াল লিংক ও যোগাযোগ</string>
+    <string name="privacy_open_online_link">অনলাইন গোপনীয়তা নীতি খুলুন</string>
+    <string name="privacy_open_online_link_pending">অনলাইন গোপনীয়তা নীতির লিংক (এখনও প্রকাশিত হয়নি)</string>
+
+    <string name="pp_s1_title">পরিচিতি</string>
+    <string name="pp_s1_body">ZORVEX নির্মিত ZORVEX CLIP-এ আপনাকে স্বাগতম। আমরা আপনার গোপনীয়তাকে সম্মান করি এবং ন্যূনতম ডেটা ব্যবহার করে ভিডিও থাম্বনেইল প্রিভিউ, অডিও স্ট্রিম ও অনুমোদিত মিডিয়া ডাউনলোড পরিচালনার জন্য এই অ্যাপ তৈরি করেছি। এটি একটি স্বতন্ত্র ইউটিলিটি এবং TikTok বা ByteDance-এর সাথে অফিশিয়ালি যুক্ত নয়।</string>
+
+    <string name="pp_s2_title">আমরা যে তথ্য সংগ্রহ করি</string>
+    <string name="pp_s2_body">ZORVEX CLIP-এ কোনো অ্যাকাউন্ট সিস্টেম বা ডেভেলপার-পরিচালিত অ্যানালিটিক্স সার্ভার নেই। তবে মূল ফিচার পরিচালনার জন্য নিম্নলিখিত সীমিত তথ্য প্রক্রিয়া করা হয়:\n• আপনি যে TikTok URL পেস্ট বা শেয়ার করেন তা মিডিয়া তথ্য ও ডাউনলোড লিংক আনার জন্য HTTPS-এর মাধ্যমে তৃতীয় পক্ষের TikWM API-তে পাঠানো হয়।\n• ভাষা, থিম, HD পছন্দ, ইকুয়ালাইজার প্রিসেট, লিংক হিস্ট্রি, ডাউনলোড তালিকা ও অডিও লাইব্রেরি আপনার ডিভাইসের SharedPreferences-এ স্থানীয়ভাবে সংরক্ষিত থাকে।\n• কোনো লিংক ফেচ, স্ট্রিম বা ডাউনলোড করার সময় IP ঠিকানা ও User-Agent-এর মতো সাধারণ নেটওয়ার্ক তথ্য সংশ্লিষ্ট সার্ভার স্বয়ংক্রিয়ভাবে গ্রহণ করতে পারে।\n• শুধুমাত্র ডেভেলপমেন্ট ডিবাগ বিল্ডে মৌলিক OkHttp রিকোয়েস্ট লগিং সক্রিয় থাকে।</string>
+
+    <string name="pp_s3_title">আমরা যে তথ্য সংগ্রহ করি না</string>
+    <string name="pp_s3_body">ZORVEX CLIP নিম্নলিখিত কোনো তথ্য সংগ্রহ, অ্যাক্সেস বা আপলোড করে না:\n• আপনার কনট্যাক্ট বা ফোনবুক।\n• আপনার ব্যক্তিগত ছবি, ভিডিও বা গ্যালারি।\n• আপনার GPS বা ডিভাইসের অবস্থান (লোকেশন)।\n• মাইক্রোফোন রেকর্ডিং বা ক্যামেরা ইনপুট।\n• ডিভাইসের অন্যান্য ব্যক্তিগত ফাইল।\n• পাসওয়ার্ড, লগইন তথ্য বা পেমেন্ট তথ্য।</string>
+
+    <string name="pp_s4_title">TikTok URL প্রক্রিয়াকরণ</string>
+    <string name="pp_s4_body">আপনি কোনো TikTok লিংক জমা বা শেয়ার করলে শিরোনাম, ক্রিয়েটর নাম, থাম্বনেইল, ভিডিও/স্লাইডশো লিংক ও অডিও স্ট্রিম পাওয়ার জন্য তা তৃতীয় পক্ষের TikWM API-তে পাঠানো হয়। আমরা এসব লিংক বিক্রি করি না। আপনি মুছে না ফেলা পর্যন্ত জমা দেওয়া লিংক আপনার ডিভাইসের Link History-তে সংরক্ষিত থাকতে পারে।</string>
+
+    <string name="pp_s5_title">তৃতীয় পক্ষের API সেবা</string>
+    <string name="pp_s5_body">মিডিয়া লিংক সমাধানের জন্য অ্যাপটি TikWM (tikwm.com) নামক তৃতীয় পক্ষের API সেবা ব্যবহার করে। জমা দেওয়া URL এবং সংশ্লিষ্ট রিকোয়েস্ট TikWM ও এর কনটেন্ট হোস্টগুলোর নিজস্ব নীতি ও শর্ত অনুযায়ী প্রক্রিয়াকৃত হয়। TikWM-এর সার্ভার বা লগিংয়ের ওপর ZORVEX-এর নিয়ন্ত্রণ নেই এবং TikTok-এর সাথে কোনো অফিশিয়াল সম্পৃক্ততা দাবি করা হয় না।</string>
+
+    <string name="pp_s6_title">ভিডিও, ছবি ও মিউজিক ডাউনলোড</string>
+    <string name="pp_s6_body">আপনার ডাউনলোড করা সকল ভিডিও, স্লাইডশো ছবি, থাম্বনেইল ও অডিও ফাইল শুধুমাত্র আপনার ডিভাইসে স্থানীয়ভাবে সংরক্ষিত হয়। Android 10+ ডিভাইসে ফাইলগুলো Scoped Storage (MediaStore) দিয়ে Movies/ZorvexClip, Pictures/ZorvexClip ও Music/ZorvexClip ফোল্ডারে সেভ হয়। Android 7–9 ডিভাইসে অ্যাপের নির্ধারিত এক্সটার্নাল ফোল্ডারে সেভ হয়। কোনো ফাইল ক্লাউডে আপলোড করা হয় না।</string>
+
+    <string name="pp_s7_title">স্টোরেজ অনুমতি</string>
+    <string name="pp_s7_body">ZORVEX CLIP কোনো অতিরিক্ত স্টোরেজ বা গ্যালারি অনুমতি (READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, READ_MEDIA_IMAGES, বা READ_MEDIA_VIDEO) চায় না। ফাইল সংরক্ষণে Scoped Storage এবং শেয়ারিংয়ে নিরাপদ FileProvider/content URI ব্যবহৃত হয়।</string>
+
+    <string name="pp_s8_title">ইন্টারনেট অনুমতি</string>
+    <string name="pp_s8_body">সংযোগ যাচাই, TikWM-এ লিংক পাঠানো, থাম্বনেইল লোড, অনলাইন ভিডিও/অডিও স্ট্রিম এবং ডাউনলোডের জন্য অ্যাপটি INTERNET ও ACCESS_NETWORK_STATE অনুমতি ব্যবহার করে। ব্যাকগ্রাউন্ড অডিও প্লেব্যাকের জন্য FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK ও WAKE_LOCK এবং Android 13+ ডিভাইসে প্লেব্যাক কন্ট্রোলের জন্য ঐচ্ছিক POST_NOTIFICATIONS ব্যবহৃত হয়।</string>
+
+    <string name="pp_s9_title">ডেটা নিরাপত্তা</string>
+    <string name="pp_s9_body">অ্যাপের সকল নেটওয়ার্ক রিকোয়েস্ট HTTPS ব্যবহার করে (ক্লিয়ারটেক্সট HTTP নিষ্ক্রিয়)। লোকাল সেটিংস ও হিস্ট্রি আপনার ডিভাইসের অ্যাপ স্যান্ডবক্সে থাকে যতক্ষণ না আপনি তা মুছে ফেলেন বা অ্যাপ আনইনস্টল করেন। তবে ইন্টারনেট ট্রান্সমিশন বা তৃতীয় পক্ষের সেবা কখনোই ১০০% নিরাপদ হিসেবে নিশ্চয়তা দেওয়া যায় না।</string>
+
+    <string name="pp_s10_title">তৃতীয় পক্ষের সেবাসমূহ</string>
+    <string name="pp_s10_body">TikWM API ও আপনি যেসব বাহ্যিক লিংক (ওয়েবসাইট, গিটহাব, টেলিগ্রাম, ইমেইল) খোলেন তার পাশাপাশি অ্যাপটি Retrofit, OkHttp, Gson, Glide ও AndroidX Media3 ExoPlayer-এর মতো ওপেন-সোর্স লাইব্রেরি ব্যবহার করে। বাহ্যিক লিংকে গেলে সংশ্লিষ্ট সাইটের গোপনীয়তা নীতি প্রযোজ্য হবে।</string>
+
+    <string name="pp_s11_title">কপিরাইট ও কনটেন্ট মালিকানা</string>
+    <string name="pp_s11_body">জমা দেওয়া লিংকের মাধ্যমে অ্যাক্সেস করা তৃতীয় পক্ষের মিডিয়ার মালিকানা বা হোস্টিং ZORVEX CLIP দাবি করে না। সকল ট্রেডমার্ক, ভিডিও, অডিও ও ছবির স্বত্ব সংশ্লিষ্ট ক্রিয়েটর ও মালিকদের। যেকোনো কনটেন্ট ডাউনলোড বা ব্যবহারের আগে প্রয়োজনীয় অনুমতি নিশ্চিত করার দায়িত্ব ব্যবহারকারীর।</string>
+
+    <string name="pp_s12_title">শিশুদের গোপনীয়তা</string>
+    <string name="pp_s12_body">ZORVEX CLIP ১৩ বছরের কম বয়সী শিশুদের জন্য নির্মিত নয় এবং জেনেশুনে শিশুদের কোনো ব্যক্তিগত তথ্য সংগ্রহ করে না। কোনো শিশু আমাদের সাথে যোগাযোগ করে ব্যক্তিগত তথ্য পাঠিয়ে থাকলে দয়া করে আমাদের জানান যেন তা মুছে ফেলা যায়।</string>
+
+    <string name="pp_s13_title">নীতির পরিবর্তন</string>
+    <string name="pp_s13_body">অ্যাপের উন্নতি, API পরিবর্তন বা আইনগত প্রয়োজনে এই গোপনীয়তা নীতি সময় সময় হালনাগাদ করা হতে পারে। যেকোনো পরিবর্তন এই স্ক্রিনের শীর্ষে থাকা সর্বশেষ হালনাগাদ তারিখে এবং প্রযোজ্য ক্ষেত্রে অনলাইন পেজে প্রতিফলিত হবে।</string>
+
+    <string name="pp_s14_title">যোগাযোগের তথ্য</string>
+    <string name="pp_s14_body">এই গোপনীয়তা নীতি, তৃতীয় পক্ষের API প্রক্রিয়াকরণ বা ZORVEX CLIP সম্পর্কে কোনো প্রশ্ন থাকলে নিচের অফিশিয়াল ওয়েবসাইট বা সাপোর্ট ইমেইল (যুক্ত হলে) ব্যবহার করে ZORVEX-এর সাথে যোগাযোগ করুন। এই অ্যাপে শুধুমাত্র যাচাইকৃত অফিশিয়াল লিংক যুক্ত করা হয়েছে।</string>
+
+    <!-- Animated Download Complete Snackbar -->
+    <string name="snackbar_download_complete">ডাউনলোড সম্পন্ন হয়েছে</string>
+    <string name="snackbar_download_complete_meta">%1$s • %2$s</string>
+</resources>

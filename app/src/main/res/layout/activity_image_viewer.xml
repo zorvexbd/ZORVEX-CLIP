@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_image_viewer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".ui.player.ImageViewerActivity">
+
+    <!-- Horizontal Swipeable Gallery -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_image_pager"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Top Overlay Header -->
+    <LinearLayout
+        android:id="@+id/top_bar_image"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#CC0B0F1A"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="6dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn_image_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_back"
+            android:padding="12dp"
+            android:src="@drawable/ic_back"
+            app:tint="@color/text_on_hero" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_image_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/text_on_hero"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                tools:text="Slideshow Image 1" />
+
+            <TextView
+                android:id="@+id/tv_image_subtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/zorvex_cyan_bright"
+                android:textSize="12sp"
+                tools:text="Saved on Device • 1 / 4" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btn_image_share"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_share"
+            android:padding="12dp"
+            android:src="@drawable/ic_share"
+            app:tint="@color/text_on_hero" />
+    </LinearLayout>
+
+    <!-- Bottom Navigation / Meta Bar -->
+    <LinearLayout
+        android:id="@+id/bottom_bar_image"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#CC0B0F1A"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn_image_prev"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_previous"
+            android:padding="12dp"
+            android:src="@drawable/ic_prev"
+            app:tint="@color/text_on_hero" />
+
+        <TextView
+            android:id="@+id/tv_image_meta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@color/text_on_hero_secondary"
+            android:textSize="12sp"
+            tools:text="1 / 4 • 1.2 MB" />
+
+        <ImageButton
+            android:id="@+id/btn_image_next"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_next"
+            android:padding="12dp"
+            android:src="@drawable/ic_next"
+            app:tint="@color/text_on_hero" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZORVEX CLIP</string>
+    <string name="brand_tagline">No-Watermark Video, Photo &amp; Audio Saver</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_playback">Music Playback</string>
+    <string name="notification_channel_playback_desc">Controls for ZORVEX CLIP audio playback</string>
+    <string name="notification_channel_downloads">Media Downloads</string>
+    <string name="notification_channel_downloads_desc">Progress updates for video, image, and audio downloads</string>
+
+    <!-- Home Screen -->
+    <string name="home_hero_badge">STUDIO DOWNLOADER</string>
+    <string name="home_hero_title">Grab any TikTok clip in HD</string>
+    <string name="home_hero_subtitle">Save videos without watermark, photo slideshows, and MP3 audio straight to your device.</string>
+    <string name="home_input_hint">Paste TikTok video or photo link...</string>
+    <string name="home_btn_paste">Paste</string>
+    <string name="home_btn_fetch">Fetch Clip</string>
+    <string name="home_fetching">Fetching media details...</string>
+    <string name="home_feature_hd">HD Video</string>
+    <string name="home_feature_photos">Slideshows</string>
+    <string name="home_feature_mp3">MP3 Audio</string>
+    <string name="home_recent_title">Fetched Clips</string>
+    <string name="home_clear_hint">Clear link</string>
+    <string name="home_empty_title">Ready to clip</string>
+    <string name="home_empty_subtitle">Copy a link from TikTok and tap Paste, or share directly into ZORVEX CLIP.</string>
+    <string name="home_clipboard_empty">Clipboard does not contain text</string>
+    <string name="home_link_detected">TikTok link detected in clipboard</string>
+
+    <!-- Video Item Actions -->
+    <string name="action_download_hd">Download HD</string>
+    <string name="action_download_video">Download Video</string>
+    <string name="action_download_images">Save %1$d Photos</string>
+    <string name="action_download_mp3">Save MP3</string>
+    <string name="action_play_audio">Play Audio</string>
+    <string name="action_remove">Remove</string>
+    <string name="badge_hd">HD</string>
+    <string name="badge_slideshow">SLIDESHOW</string>
+    <string name="badge_no_watermark">NO WM</string>
+    <string name="toast_download_started">Download started — check Downloads tab</string>
+    <string name="toast_audio_queued">Playing audio in ZORVEX Music</string>
+
+    <!-- Downloads Screen -->
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_subtitle">%1$d items saved &amp; queued</string>
+    <string name="downloads_clear_completed">Clear Done</string>
+    <string name="filter_all">All</string>
+    <string name="filter_videos">Videos</string>
+    <string name="filter_images">Images</string>
+    <string name="filter_music">Music</string>
+    <string name="status_queued">Queued</string>
+    <string name="status_downloading">Downloading %1$d%%</string>
+    <string name="status_downloading_unknown">Downloading...</string>
+    <string name="status_completed">Saved</string>
+    <string name="status_failed">Failed</string>
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_delete">Delete</string>
+    <string name="downloads_empty_title">No downloads yet</string>
+    <string name="downloads_empty_subtitle">Your saved HD videos, slideshow photos, and MP3 tracks will appear here.</string>
+    <string name="toast_no_app_to_open">No compatible app found to open this file</string>
+    <string name="toast_deleted">Item removed</string>
+    <string name="toast_cleared_completed">Completed entries cleared</string>
+
+    <!-- Music Screen -->
+    <string name="music_title">Music Player</string>
+    <string name="music_subtitle">Powered by Media3 ExoPlayer</string>
+    <string name="music_now_playing_label">NOW PLAYING</string>
+    <string name="music_no_track">Select a track to play</string>
+    <string name="music_no_artist">Fetch or download a clip to build your library</string>
+    <string name="music_queue_title">Audio Library</string>
+    <string name="music_badge_offline">OFFLINE</string>
+    <string name="music_badge_stream">STREAM</string>
+    <string name="music_empty_title">Your library is quiet</string>
+    <string name="music_empty_subtitle">Fetch any TikTok clip on Home to stream its sound or save the MP3 for offline listening.</string>
+    <string name="mini_player_expand">Open Music Player</string>
+    <string name="mini_player_dismiss">Close mini player</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Customize language, theme &amp; downloads</string>
+    <string name="settings_section_general">Preferences</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_bn">বাংলা</string>
+    <string name="settings_theme_title">Appearance</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_hd_title">Prefer HD Quality</string>
+    <string name="settings_hd_desc">Automatically fetch and download highest resolution video when available.</string>
+    <string name="settings_section_storage">Storage &amp; Files</string>
+    <string name="settings_storage_usage_title">Storage Usage</string>
+    <string name="settings_storage_calculating">Calculating storage…</string>
+    <string name="settings_storage_summary">%1$d saved files • %2$s cache</string>
+    <string name="storage_label_videos">Videos</string>
+    <string name="storage_label_audio">Audio</string>
+    <string name="storage_label_images">Images</string>
+    <string name="storage_file_count">%1$d files</string>
+    <string name="settings_folder_title">Save Location</string>
+    <string name="settings_cache_title">App Cache</string>
+    <string name="settings_cache_desc">Currently using %1$s</string>
+    <string name="settings_btn_clear_cache">Clear</string>
+    <string name="settings_btn_clear_cache_full">Clear Cache</string>
+    <string name="settings_clear_cache_note">Frees temporary cache only — downloaded media stays safe.</string>
+    <string name="toast_cache_cleared">Cache cleared</string>
+    <string name="toast_cache_freed">Freed %1$s of cache</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_version_title">ZORVEX CLIP</string>
+    <string name="settings_version_desc">Version %1$s • Java &amp; XML Architecture</string>
+    <string name="settings_storage_note">Uses Android Scoped Storage — zero broad gallery permissions required.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_app_logo">ZORVEX CLIP logo</string>
+    <string name="cd_thumbnail">Media thumbnail</string>
+    <string name="cd_avatar">Creator avatar</string>
+    <string name="cd_play_pause">Play or pause audio</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_shuffle">Toggle shuffle</string>
+    <string name="cd_repeat">Cycle repeat mode</string>
+    <string name="cd_album_art">Album cover artwork</string>
+    <string name="cd_back">Go back</string>
+
+    <!-- Link History -->
+    <string name="nav_history">History</string>
+    <string name="home_history_title">Link History</string>
+    <string name="home_history_clear">Clear All</string>
+    <string name="history_subtitle">%1$d saved links</string>
+    <string name="history_subtitle_filtered">%1$d of %2$d links</string>
+    <string name="history_search_hint">Search by title, creator, or URL...</string>
+    <string name="history_clear_search">Clear search</string>
+    <string name="filter_slideshows">Slideshows</string>
+    <string name="history_no_results_title">No matching links</string>
+    <string name="history_no_results_subtitle">Try another keyword or clear your search filter.</string>
+    <string name="history_empty_title">No link history yet</string>
+    <string name="history_empty_subtitle">Every TikTok link you fetch is saved here so you can quickly open or re-download it anytime.</string>
+    <string name="toast_history_cleared">Link history cleared</string>
+
+    <!-- Thumbnail Viewer & Download -->
+    <string name="thumb_preview_title">Video Thumbnail</string>
+    <string name="action_view_thumb">View Thumb</string>
+    <string name="action_save_thumb">Save Thumb</string>
+    <string name="action_download_thumb">Download Thumbnail</string>
+    <string name="action_close">Close</string>
+    <string name="toast_thumb_download_started">Saving thumbnail — check Downloads tab</string>
+
+    <!-- Video Player (ExoPlayer) -->
+    <string name="action_watch_video">Watch Video</string>
+    <string name="preview_label_instant">Instant Preview</string>
+    <string name="player_label_online">Online Stream</string>
+    <string name="player_label_offline">Saved on Device</string>
+    <string name="player_error_missing_url">Video URL is missing or unavailable.</string>
+    <string name="player_error_playback">Unable to play video (%1$s)</string>
+
+    <!-- In-App Media Viewer & Playback -->
+    <string name="action_play">Play</string>
+    <string name="action_view">View</string>
+    <string name="image_viewer_counter">%1$d / %2$d</string>
+    <string name="image_viewer_error">Unable to load this image.</string>
+    <string name="toast_media_unavailable">This media file is unavailable.</string>
+
+    <!-- Audio Equalizer -->
+    <string name="eq_dialog_title">Audio Equalizer</string>
+    <string name="eq_open_cd">Open audio equalizer</string>
+    <string name="eq_toggle_cd">Toggle equalizer</string>
+    <string name="eq_presets_label">Preset Profiles</string>
+    <string name="eq_preset_flat">Flat</string>
+    <string name="eq_preset_bass_boost">Bass Boost</string>
+    <string name="eq_preset_pop">Pop</string>
+    <string name="eq_preset_classical">Classical</string>
+    <string name="eq_preset_custom">Custom</string>
+    <string name="eq_status_off">Off • Default audio</string>
+    <string name="eq_status_active">Active • %1$s</string>
+    <string name="eq_bass_boost_slider">Bass Boost</string>
+    <string name="eq_action_reset">Reset</string>
+    <string name="eq_action_done">Done</string>
+
+    <!-- About & Connect -->
+    <string name="settings_section_about_connect">About &amp; Connect</string>
+    <string name="connect_privacy_policy">Privacy Policy</string>
+    <string name="connect_website">Official Website</string>
+    <string name="connect_telegram">Telegram</string>
+    <string name="connect_email">Email Support</string>
+    <string name="connect_github">GitHub</string>
+    <string name="connect_about_app">About ZORVEX CLIP</string>
+    <string name="connect_app_version">App Version</string>
+    <string name="cd_external_link">Opens external link</string>
+
+    <!-- Social Media Screen -->
+    <string name="social_screen_title">Official Social Media</string>
+    <string name="social_desc_website">Visit the official ZORVEX portal for announcements, guides, and app updates.</string>
+    <string name="social_desc_github">Explore official ZORVEX repositories, releases, and project updates on GitHub.</string>
+    <string name="social_desc_telegram">Join the official Telegram community for news and quick support.</string>
+    <string name="social_desc_email">Reach our support team directly through your default email application.</string>
+    <string name="social_coming_soon">Official link not configured yet</string>
+    <string name="social_status_pending">Soon</string>
+    <string name="social_footer_note">Only verified official ZORVEX channels are listed here.</string>
+
+    <!-- About Screen -->
+    <string name="about_screen_title">About ZORVEX CLIP</string>
+    <string name="about_tagline">Download. Discover. Enjoy.</string>
+    <string name="about_version_badge">Version %1$s</string>
+    <string name="about_description">ZORVEX CLIP is a multimedia utility designed to preview video thumbnails, stream available audio, and manage authorized media downloads.</string>
+    <string name="about_section_developer">Developer Information</string>
+    <string name="about_label_developer">Developer</string>
+    <string name="about_label_version">App Version</string>
+    <string name="about_affiliation_note">ZORVEX CLIP is an independent utility and is not affiliated with, endorsed by, or sponsored by TikTok or ByteDance Ltd.</string>
+    <string name="about_section_links">Links &amp; Legal</string>
+    <string name="about_social_links">Social Media Links</string>
+    <string name="about_social_links_desc">Website, GitHub, Telegram &amp; Support</string>
+    <string name="about_privacy_desc">Read how your URLs, files, and settings are handled</string>
+
+    <!-- Email Subjects & Safe Link Toasts -->
+    <string name="email_support_subject">ZORVEX CLIP Support Request</string>
+    <string name="email_privacy_subject">ZORVEX CLIP Privacy Inquiry</string>
+    <string name="toast_link_not_configured">This official link is not configured yet.</string>
+    <string name="toast_telegram_not_configured">Official Telegram link is not configured yet.</string>
+    <string name="toast_email_not_configured">Official support email is not configured yet.</string>
+    <string name="toast_privacy_url_not_configured">Online privacy policy URL is not configured yet. You can read the full policy right here.</string>
+    <string name="toast_no_browser_app">No browser app found to open this link.</string>
+    <string name="toast_no_email_app">No email app found on this device.</string>
+
+    <!-- Privacy Policy Screen (14 Sections) -->
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_badge">TRANSPARENCY &amp; PRIVACY</string>
+    <string name="privacy_last_updated">Last Updated: %1$s</string>
+    <string name="privacy_header_note">This policy accurately reflects how ZORVEX CLIP handles submitted links, local storage, permissions, and third-party API processing.</string>
+    <string name="privacy_links_heading">Official Links &amp; Contact</string>
+    <string name="privacy_open_online_link">Open Online Privacy Policy</string>
+    <string name="privacy_open_online_link_pending">Online Privacy Policy URL (Not yet published)</string>
+
+    <string name="pp_s1_title">Introduction</string>
+    <string name="pp_s1_body">Welcome to ZORVEX CLIP, developed by ZORVEX. We respect your privacy and built this utility so you can preview video thumbnails, stream available audio, and manage authorized media downloads with minimal data handling. ZORVEX CLIP is an independent tool and is not officially affiliated with TikTok or ByteDance.</string>
+
+    <string name="pp_s2_title">Information We Collect</string>
+    <string name="pp_s2_body">ZORVEX CLIP does not include user accounts or developer-operated analytics servers. However, when you use the app, the following limited information is handled strictly to provide core features:\n• TikTok URLs you paste or share into the app are transmitted over HTTPS to the third-party TikWM API so media metadata and download links can be retrieved.\n• Local app data stored on your device via Android SharedPreferences includes your language, theme, HD quality preference, equalizer preset, link history, download queue records, and audio library list.\n• Standard HTTP request metadata (such as your IP address and app User-Agent header) is naturally received by third-party servers hosting the API or media files you choose to fetch, stream, or download.\n• Debug builds (not intended for end-user release) enable basic OkHttp request logging locally during development.</string>
+
+    <string name="pp_s3_title">Information We Do Not Collect</string>
+    <string name="pp_s3_body">ZORVEX CLIP does not collect, access, or upload:\n• Your contacts or address book.\n• Your personal photos, videos, or gallery library.\n• Your GPS or approximate device location.\n• Microphone recordings or camera input.\n• Private user files stored elsewhere on your device.\n• Passwords, login credentials, or payment details.</string>
+
+    <string name="pp_s4_title">TikTok URL Processing</string>
+    <string name="pp_s4_body">When you enter or share a TikTok link, ZORVEX CLIP sends that submitted URL to the TikWM third-party API to retrieve publicly accessible metadata such as title, creator handle, thumbnail URL, available video/slideshow links, and audio stream URL. We do not modify or sell submitted URLs. Submitted links may also be saved locally in your Link History on your device until you clear them.</string>
+
+    <string name="pp_s5_title">Third-Party API Services</string>
+    <string name="pp_s5_body">Media link resolution relies on TikWM (tikwm.com), an independent third-party API provider. Because submitted TikTok URLs and resulting requests pass through TikWM and its upstream content hosts, those third parties process network requests under their own terms and privacy policies. ZORVEX does not control TikWM servers, logging practices, or availability, and makes no claim of official affiliation with TikTok.</string>
+
+    <string name="pp_s6_title">Video, Image and Music Downloads</string>
+    <string name="pp_s6_body">All videos, slideshow images, thumbnails, and audio tracks that you choose to download are saved locally on your device. On Android 10 (API 29) and newer, files are written via Android Scoped Storage (MediaStore) into Movies/ZorvexClip, Pictures/ZorvexClip, and Music/ZorvexClip. On Android 7–9 (API 24–28), files are saved inside the app\'s private external media directory. ZORVEX does not upload your downloaded files to any cloud server.</string>
+
+    <string name="pp_s7_title">Storage Permissions</string>
+    <string name="pp_s7_body">ZORVEX CLIP is designed to minimize permissions. It does NOT request broad storage or gallery permissions such as READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, READ_MEDIA_IMAGES, or READ_MEDIA_VIDEO. Saving media uses Android Scoped Storage, and sharing uses secure content URIs / FileProvider grants limited to the specific file you select.</string>
+
+    <string name="pp_s8_title">Internet Permission</string>
+    <string name="pp_s8_body">The app requests INTERNET and ACCESS_NETWORK_STATE permissions to check connectivity, send submitted URLs to TikWM, load thumbnails, stream online video and audio previews, and download selected media files. It also uses FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK, and WAKE_LOCK to keep audio playback reliable in the background, plus optional POST_NOTIFICATIONS on Android 13+ for playback controls.</string>
+
+    <string name="pp_s9_title">Data Security</string>
+    <string name="pp_s9_body">Network requests made by ZORVEX CLIP enforce HTTPS (cleartext HTTP traffic is disabled in AndroidManifest). Local preferences and history remain inside your device\'s app sandbox unless you clear them or uninstall the app. However, no internet transmission or third-party service can be guaranteed 100% secure.</string>
+
+    <string name="pp_s10_title">Third-Party Services</string>
+    <string name="pp_s10_body">In addition to TikWM API processing and external links you choose to open (such as our website, GitHub, Telegram, or email app), ZORVEX CLIP integrates standard open-source client libraries including Retrofit, OkHttp, Gson, Glide (for image caching/loading), and AndroidX Media3 ExoPlayer (for media playback). When you tap an external link, you leave this app and the destination service\'s own privacy policy applies.</string>
+
+    <string name="pp_s11_title">Copyright and Content Ownership</string>
+    <string name="pp_s11_body">ZORVEX CLIP does not host or own the third-party media accessed through submitted URLs. All trademarks, videos, audio tracks, and images belong to their respective creators and rights holders. Users are solely responsible for ensuring they have authorization or legal permission before downloading, storing, or redistributing any content.</string>
+
+    <string name="pp_s12_title">Children\'s Privacy</string>
+    <string name="pp_s12_body">ZORVEX CLIP is not directed toward children under the age of 13 and does not knowingly collect personal information from children. If you believe a child has submitted personal data through any official contact channel, please contact us so it can be removed.</string>
+
+    <string name="pp_s13_title">Policy Changes</string>
+    <string name="pp_s13_body">We may update this Privacy Policy from time to time to reflect app improvements, API changes, or legal requirements. Updates will be reflected by the Last Updated date at the top of this screen and, where applicable, on our official privacy policy webpage.</string>
+
+    <string name="pp_s14_title">Contact Information</string>
+    <string name="pp_s14_body">If you have questions about this Privacy Policy, third-party API processing, or ZORVEX CLIP, please reach out to ZORVEX using the official website or support email button below once configured. Only verified official links are included in this app.</string>
+
+    <!-- Animated Download Complete Snackbar -->
+    <string name="snackbar_download_complete">Download complete</string>
+    <string name="snackbar_download_complete_meta">%1$s • %2$s</string>
+</resources>

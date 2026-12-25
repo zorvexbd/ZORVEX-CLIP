@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Accents (Dark Obsidian Studio) -->
+    <color name="zorvex_cyan">#00E5FF</color>
+    <color name="zorvex_cyan_bright">#33ECFF</color>
+    <color name="zorvex_cyan_soft">#2200E5FF</color>
+    <color name="zorvex_coral">#FF2E63</color>
+    <color name="zorvex_coral_bright">#FF5480</color>
+    <color name="zorvex_coral_soft">#24FF2E63</color>
+    <color name="zorvex_emerald">#10E588</color>
+    <color name="zorvex_amber">#FFB020</color>
+    <color name="zorvex_error">#FF4D6D</color>
+
+    <!-- Dark Obsidian Surfaces -->
+    <color name="bg_screen">#0B0F1A</color>
+    <color name="bg_surface">#13192B</color>
+    <color name="bg_surface_elevated">#1B243C</color>
+    <color name="bg_input">#0F1525</color>
+    <color name="bg_nav_bar">#0E1424</color>
+    <color name="bg_mini_player">#161F36</color>
+    <color name="stroke_subtle">#253252</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F2F6FF</color>
+    <color name="text_secondary">#9FB0CC</color>
+    <color name="text_tertiary">#6C7E9E</color>
+    <color name="text_on_accent">#07101C</color>
+    <color name="text_on_hero">#FFFFFF</color>
+    <color name="text_on_hero_secondary">#D6E4FA</color>
+
+    <!-- About & Privacy Policy Premium Dark/Red Palette -->
+    <color name="brand_red">#FF3352</color>
+    <color name="brand_red_soft">#26FF3352</color>
+    <color name="brand_black">#050608</color>
+    <color name="brand_card_dark">#111319</color>
+    <color name="brand_card_stroke">#242836</color>
+    <color name="brand_text_white">#FFFFFF</color>
+    <color name="brand_text_gray">#B8C0D0</color>
+    <color name="brand_text_muted">#7E879C</color>
+</resources>

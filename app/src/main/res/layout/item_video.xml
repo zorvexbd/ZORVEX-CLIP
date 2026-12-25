@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Zorvex.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Thumbnail + Overlay Badges -->
+            <FrameLayout
+                android:id="@+id/frame_thumbnail"
+                android:layout_width="104dp"
+                android:layout_height="132dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/iv_video_cover"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/cd_thumbnail"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_music_vinyl"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearance.Zorvex.Rounded12" />
+
+                <ImageView
+                    android:id="@+id/iv_play_overlay"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/bg_badge_dark"
+                    android:contentDescription="@string/action_watch_video"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_play"
+                    app:tint="@color/text_on_hero" />
+
+                <TextView
+                    android:id="@+id/tv_video_badge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top|start"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/bg_badge_dark"
+                    android:paddingStart="6dp"
+                    android:paddingTop="2dp"
+                    android:paddingEnd="6dp"
+                    android:paddingBottom="2dp"
+                    android:text="@string/badge_no_watermark"
+                    android:textColor="@color/zorvex_cyan_bright"
+                    android:textSize="9sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_video_duration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|end"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/bg_badge_dark"
+                    android:paddingStart="6dp"
+                    android:paddingTop="2dp"
+                    android:paddingEnd="6dp"
+                    android:paddingBottom="2dp"
+                    android:textColor="@color/text_on_hero"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    tools:text="0:42" />
+            </FrameLayout>
+
+            <!-- Details Column -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/iv_author_avatar"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:contentDescription="@string/cd_avatar"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/zorvex_icon_fg"
+                        app:shapeAppearanceOverlay="@style/ShapeAppearance.Zorvex.Circle" />
+
+                    <TextView
+                        android:id="@+id/tv_author_name"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:textColor="@color/zorvex_cyan"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        tools:text="@creatorstudio" />
+
+                    <ImageButton
+                        android:id="@+id/btn_remove_video"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_marginEnd="-10dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="@string/action_remove"
+                        android:padding="13dp"
+                        android:src="@drawable/ic_close"
+                        app:tint="@color/text_tertiary" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_video_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="3"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    tools:text="Amazing cinematic night cityscape transition shot in 60fps HD!" />
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <!-- Stats Row -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_visibility"
+                        app:tint="@color/text_tertiary" />
+
+                    <TextView
+                        android:id="@+id/tv_stat_views"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        tools:text="1.4M" />
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:layout_marginStart="12dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_favorite"
+                        app:tint="@color/zorvex_coral" />
+
+                    <TextView
+                        android:id="@+id/tv_stat_likes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp"
+                        tools:text="218K" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Primary Action Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_download_primary"
+            style="@style/Widget.Zorvex.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/action_download_hd"
+            app:icon="@drawable/ic_downloads"
+            app:iconGravity="textStart"
+            app:iconSize="18dp"
+            app:iconTint="@color/text_on_accent" />
+
+        <!-- Secondary Video & Thumbnail Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_watch_video"
+                style="@style/Widget.Zorvex.Button.Coral"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="@string/action_watch_video"
+                app:icon="@drawable/ic_play"
+                app:iconGravity="textStart"
+                app:iconSize="18dp"
+                app:iconTint="@color/text_on_hero" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_view_thumb"
+                style="@style/Widget.Zorvex.Button.Tonal"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="@string/action_view_thumb"
+                app:icon="@drawable/ic_image"
+                app:iconGravity="textStart"
+                app:iconSize="17dp"
+                app:iconTint="@color/zorvex_amber" />
+        </LinearLayout>
+
+        <!-- Secondary Audio & Thumbnail Download Actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_download_thumb"
+                style="@style/Widget.Zorvex.Button.Tonal"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:text="@string/action_save_thumb"
+                android:textSize="12sp"
+                app:icon="@drawable/ic_downloads"
+                app:iconGravity="textStart"
+                app:iconSize="16dp"
+                app:iconTint="@color/zorvex_amber" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_download_mp3"
+                style="@style/Widget.Zorvex.Button.Tonal"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:text="@string/action_download_mp3"
+                android:textSize="12sp"
+                app:icon="@drawable/ic_music"
+                app:iconGravity="textStart"
+                app:iconSize="16dp"
+                app:iconTint="@color/zorvex_coral" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_play_audio"
+                style="@style/Widget.Zorvex.Button.Tonal"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:text="@string/action_play_audio"
+                android:textSize="12sp"
+                app:icon="@drawable/ic_play"
+                app:iconGravity="textStart"
+                app:iconSize="16dp"
+                app:iconTint="@color/zorvex_cyan" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

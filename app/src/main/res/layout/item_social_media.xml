@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/brand_card_dark"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/brand_card_stroke"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <FrameLayout
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_icon_red_soft">
+
+                <ImageView
+                    android:id="@+id/iv_social_icon"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    app:tint="@color/brand_red"
+                    tools:src="@drawable/ic_globe" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_social_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/brand_text_white"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        tools:text="Official Website" />
+
+                    <ImageView
+                        android:id="@+id/iv_external_indicator"
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:layout_marginStart="6dp"
+                        android:contentDescription="@string/cd_external_link"
+                        android:src="@drawable/ic_external_link"
+                        app:tint="@color/brand_red" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_social_desc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/brand_text_gray"
+                    android:textSize="13sp"
+                    tools:text="Visit the official ZORVEX portal for updates and downloads." />
+
+                <TextView
+                    android:id="@+id/tv_social_url"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/brand_red"
+                    android:textSize="12sp"
+                    tools:text="https://zorvex.free.nf/" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_social_open"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/action_open"
+            android:textAllCaps="false"
+            android:textColor="@color/brand_text_white"
+            android:textStyle="bold"
+            app:backgroundTint="@color/brand_red"
+            app:cornerRadius="12dp"
+            app:icon="@drawable/ic_external_link"
+            app:iconGravity="textEnd"
+            app:iconSize="16dp"
+            app:iconTint="@color/brand_text_white" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Accents -->
+    <color name="zorvex_cyan">#0097B2</color>
+    <color name="zorvex_cyan_bright">#00E5FF</color>
+    <color name="zorvex_cyan_soft">#1A0097B2</color>
+    <color name="zorvex_coral">#E62254</color>
+    <color name="zorvex_coral_bright">#FF2E63</color>
+    <color name="zorvex_coral_soft">#1AE62254</color>
+    <color name="zorvex_emerald">#0EA968</color>
+    <color name="zorvex_amber">#D98A00</color>
+    <color name="zorvex_error">#D92D4E</color>
+
+    <!-- Light Theme Surfaces -->
+    <color name="bg_screen">#F3F6FB</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_elevated">#E9EFF8</color>
+    <color name="bg_input">#EEF3FA</color>
+    <color name="bg_nav_bar">#FFFFFF</color>
+    <color name="bg_mini_player">#10172A</color>
+    <color name="stroke_subtle">#D8E1EE</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0E1525</color>
+    <color name="text_secondary">#4C5B76</color>
+    <color name="text_tertiary">#7A88A1</color>
+    <color name="text_on_accent">#FFFFFF</color>
+    <color name="text_on_hero">#FFFFFF</color>
+    <color name="text_on_hero_secondary">#D5E2F5</color>
+
+    <!-- Launcher Icon -->
+    <color name="ic_launcher_bg">#0B0F1A</color>
+
+    <!-- About & Privacy Policy Premium Dark/Red Palette -->
+    <color name="brand_red">#FF2E4D</color>
+    <color name="brand_red_soft">#22FF2E4D</color>
+    <color name="brand_black">#050608</color>
+    <color name="brand_card_dark">#111319</color>
+    <color name="brand_card_stroke">#242836</color>
+    <color name="brand_text_white">#FFFFFF</color>
+    <color name="brand_text_gray">#B8C0D0</color>
+    <color name="brand_text_muted">#7E879C</color>
+</resources>

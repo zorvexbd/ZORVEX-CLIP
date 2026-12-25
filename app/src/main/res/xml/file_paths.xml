@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path
+        name="movies"
+        path="Movies/ZorvexClip/" />
+    <external-files-path
+        name="pictures"
+        path="Pictures/ZorvexClip/" />
+    <external-files-path
+        name="music"
+        path="Music/ZorvexClip/" />
+    <files-path
+        name="internal_movies"
+        path="Movies/ZorvexClip/" />
+    <files-path
+        name="internal_pictures"
+        path="Pictures/ZorvexClip/" />
+    <files-path
+        name="internal_music"
+        path="Music/ZorvexClip/" />
+    <cache-path
+        name="cache"
+        path="." />
+</paths>
