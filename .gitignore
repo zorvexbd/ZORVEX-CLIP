@@ -1,19 +1,37 @@
-*.iml
+# Gradle
+.gradle/
 .gradle
-.kotlin
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+/build/
+/app/build/
+**/build/
+
+# Kotlin
+.kotlin/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.android-preview/
+
+# Local configuration
 local.properties
 .env
+
+# Keystore and signing files
 debug.keystore
-.android-preview/
+darknexus-release.keystore
+*.jks
+*.keystore
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Generated files
+/captures/
+.DS_Store

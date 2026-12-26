@@ -19,11 +19,11 @@ android {
     // Preserve AI Studio signingConfigs for building, installing, and updating APKs.
     signingConfigs {
         release {
-            def keystorePath = System.getenv('KEYSTORE_PATH') ?: "${rootDir}/my-upload-key.jks"
+            def keystorePath = System.getenv('KEYSTORE_PATH') ?: "${rootDir}/darknexus-release.keystore"
             storeFile file(keystorePath)
-            storePassword System.getenv('STORE_PASSWORD')
-            keyAlias 'upload'
-            keyPassword System.getenv('KEY_PASSWORD')
+            storePassword "darknexus"
+            keyAlias 'darknexus'
+            keyPassword "darknexus"
         }
         debugConfig {
             storeFile file("${rootDir}/debug.keystore")

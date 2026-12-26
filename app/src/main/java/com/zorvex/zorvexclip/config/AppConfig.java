@@ -18,9 +18,9 @@ public final class AppConfig {
     public static final String GITHUB_URL = "https://github.com/zorvexbd";
 
     // Placeholders — replace with verified official addresses before release
-    public static final String TELEGRAM_URL = "[INSERT_OFFICIAL_TELEGRAM_URL]";
-    public static final String SUPPORT_EMAIL = "[INSERT_OFFICIAL_SUPPORT_EMAIL]";
-    public static final String PRIVACY_POLICY_URL = "[INSERT_OFFICIAL_PRIVACY_POLICY_URL]";
+    public static final String TELEGRAM_URL = "https://t.me/zorvexbd";
+    public static final String SUPPORT_EMAIL = "zorvexbd@gmail.com";
+    public static final String PRIVACY_POLICY_URL = "https://zorvex.free.nf/zorvex-clip/";
 
     private AppConfig() {
     }

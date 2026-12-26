@@ -83,10 +83,7 @@
                         android:layout_width="84dp"
                         android:layout_height="84dp"
                         android:contentDescription="@string/cd_app_logo"
-                        android:src="@mipmap/ic_launcher"
-                        app:shapeAppearanceOverlay="@style/ShapeAppearance.Zorvex.Rounded16"
-                        app:strokeColor="@color/brand_red"
-                        app:strokeWidth="2dp" />
+                        android:src="@drawable/zorvex_icon_fg"/>
 
                     <TextView
                         android:id="@+id/tv_about_app_name"
