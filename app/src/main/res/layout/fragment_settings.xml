@@ -87,21 +87,19 @@
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_lang_en"
-                        style="?attr/materialButtonOutlinedStyle"
+                        style="@style/Widget.Zorvex.Button.Toggle"
                         android:layout_width="0dp"
                         android:layout_height="48dp"
                         android:layout_weight="1"
-                        android:text="@string/settings_language_en"
-                        android:textAllCaps="false" />
+                        android:text="@string/settings_language_en" />
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_lang_bn"
-                        style="?attr/materialButtonOutlinedStyle"
+                        style="@style/Widget.Zorvex.Button.Toggle"
                         android:layout_width="0dp"
                         android:layout_height="48dp"
                         android:layout_weight="1"
-                        android:text="@string/settings_language_bn"
-                        android:textAllCaps="false" />
+                        android:text="@string/settings_language_bn" />
                 </com.google.android.material.button.MaterialButtonToggleGroup>
 
                 <View
@@ -145,30 +143,27 @@
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_theme_dark"
-                        style="?attr/materialButtonOutlinedStyle"
+                        style="@style/Widget.Zorvex.Button.Toggle"
                         android:layout_width="0dp"
                         android:layout_height="48dp"
                         android:layout_weight="1"
-                        android:text="@string/settings_theme_dark"
-                        android:textAllCaps="false" />
+                        android:text="@string/settings_theme_dark" />
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_theme_light"
-                        style="?attr/materialButtonOutlinedStyle"
+                        style="@style/Widget.Zorvex.Button.Toggle"
                         android:layout_width="0dp"
                         android:layout_height="48dp"
                         android:layout_weight="1"
-                        android:text="@string/settings_theme_light"
-                        android:textAllCaps="false" />
+                        android:text="@string/settings_theme_light" />
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_theme_system"
-                        style="?attr/materialButtonOutlinedStyle"
+                        style="@style/Widget.Zorvex.Button.Toggle"
                         android:layout_width="0dp"
                         android:layout_height="48dp"
                         android:layout_weight="1"
-                        android:text="@string/settings_theme_system"
-                        android:textAllCaps="false" />
+                        android:text="@string/settings_theme_system" />
                 </com.google.android.material.button.MaterialButtonToggleGroup>
 
                 <View
@@ -190,7 +185,7 @@
                         android:layout_height="22dp"
                         android:contentDescription="@null"
                         android:src="@drawable/ic_hd"
-                        app:tint="@color/zorvex_emerald" />
+                        app:tint="@color/nexus_accent_cyan" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -219,6 +214,7 @@
 
                     <com.google.android.material.materialswitch.MaterialSwitch
                         android:id="@+id/switch_prefer_hd"
+                        style="@style/Widget.Zorvex.Switch"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content" />
                 </LinearLayout>
@@ -315,28 +311,28 @@
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="0"
-                            android:background="@color/zorvex_cyan" />
+                            android:background="@color/nexus_accent_cyan" />
 
                         <View
                             android:id="@+id/bar_storage_audio"
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="0"
-                            android:background="@color/zorvex_coral" />
+                            android:background="@color/nexus_accent_red" />
 
                         <View
                             android:id="@+id/bar_storage_image"
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="0"
-                            android:background="@color/zorvex_amber" />
+                            android:background="@color/nexus_accent_cyan_bright" />
 
                         <View
                             android:id="@+id/bar_storage_cache"
                             android:layout_width="0dp"
                             android:layout_height="match_parent"
                             android:layout_weight="0"
-                            android:background="@color/zorvex_emerald" />
+                            android:background="@color/nexus_success" />
 
                         <View
                             android:id="@+id/bar_storage_empty"
@@ -460,7 +456,7 @@
                             android:layout_height="18dp"
                             android:contentDescription="@null"
                             android:src="@drawable/ic_image"
-                            app:tint="@color/zorvex_amber" />
+                            app:tint="@color/nexus_accent_cyan_bright" />
 
                         <TextView
                             android:layout_width="0dp"
@@ -549,7 +545,7 @@
                         android:layout_height="20dp"
                         android:contentDescription="@null"
                         android:src="@drawable/ic_folder"
-                        app:tint="@color/zorvex_amber" />
+                        app:tint="@color/nexus_accent_cyan" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -577,7 +573,7 @@
                     </LinearLayout>
                 </LinearLayout>
 
-                <!-- One-Tap Clear Cache Button -->
+                <!-- One-Tap Clear Cache Button (Elevated Dark + Cyan Icon) -->
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btn_clear_cache"
                     style="@style/Widget.Zorvex.Button.Tonal"
@@ -588,7 +584,7 @@
                     app:icon="@drawable/ic_clean"
                     app:iconGravity="textStart"
                     app:iconSize="18dp"
-                    app:iconTint="@color/zorvex_emerald" />
+                    app:iconTint="@color/nexus_accent_cyan" />
 
                 <TextView
                     android:layout_width="match_parent"

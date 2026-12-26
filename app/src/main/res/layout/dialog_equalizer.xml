@@ -56,6 +56,7 @@
 
             <com.google.android.material.materialswitch.MaterialSwitch
                 android:id="@+id/switch_eq_enabled"
+                style="@style/Widget.Zorvex.Switch"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:contentDescription="@string/eq_toggle_cd" />
@@ -96,28 +97,28 @@
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chip_eq_flat"
-                    style="@style/Widget.Material3.Chip.Filter"
+                    style="@style/Widget.Zorvex.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="48dp"
                     android:text="@string/eq_preset_flat" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chip_eq_bass"
-                    style="@style/Widget.Material3.Chip.Filter"
+                    style="@style/Widget.Zorvex.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="48dp"
                     android:text="@string/eq_preset_bass_boost" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chip_eq_pop"
-                    style="@style/Widget.Material3.Chip.Filter"
+                    style="@style/Widget.Zorvex.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="48dp"
                     android:text="@string/eq_preset_pop" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chip_eq_classical"
-                    style="@style/Widget.Material3.Chip.Filter"
+                    style="@style/Widget.Zorvex.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="48dp"
                     android:text="@string/eq_preset_classical" />

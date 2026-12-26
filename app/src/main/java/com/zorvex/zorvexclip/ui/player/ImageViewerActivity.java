@@ -16,7 +16,9 @@ import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.PagerSnapHelper;
 import androidx.recyclerview.widget.RecyclerView;
@@ -74,6 +76,7 @@ public class ImageViewerActivity extends AppCompatActivity {
             return;
         }
 
+        configureDarkSystemBars();
         applyWindowInsets();
         setupControls();
         setupPager();
@@ -96,6 +99,15 @@ public class ImageViewerActivity extends AppCompatActivity {
         }
         int start = intent.getIntExtra(EXTRA_START_INDEX, 0);
         currentIndex = Math.max(0, Math.min(start, Math.max(0, imageItems.size() - 1)));
+    }
+
+    private void configureDarkSystemBars() {
+        WindowInsetsControllerCompat controller =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        if (controller != null) {
+            controller.setAppearanceLightStatusBars(false);
+            controller.setAppearanceLightNavigationBars(false);
+        }
     }
 
     private void applyWindowInsets() {

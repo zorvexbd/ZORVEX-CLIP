@@ -5,7 +5,6 @@ import android.animation.AnimatorListenerAdapter;
 import android.animation.ValueAnimator;
 import android.content.Context;
 import android.graphics.Canvas;
-import android.graphics.Color;
 import android.graphics.Paint;
 import android.graphics.Path;
 import android.graphics.PathMeasure;
@@ -62,7 +61,7 @@ public class AnimatedCheckmarkView extends View {
         ringPaint.setColor(accentColor);
 
         checkPaint.setStyle(Paint.Style.STROKE);
-        checkPaint.setColor(Color.WHITE);
+        checkPaint.setColor(ContextCompat.getColor(context, R.color.nexus_text_on_accent));
         checkPaint.setStrokeCap(Paint.Cap.ROUND);
         checkPaint.setStrokeJoin(Paint.Join.ROUND);
     }

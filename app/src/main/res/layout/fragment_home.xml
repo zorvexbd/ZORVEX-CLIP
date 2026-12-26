@@ -64,7 +64,7 @@
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="156dp"
-            app:cardBackgroundColor="#0B0F1A"
+            app:cardBackgroundColor="@color/nexus_player_bg"
             app:cardCornerRadius="22dp"
             app:cardElevation="0dp"
             app:strokeColor="@color/stroke_subtle"
@@ -218,7 +218,7 @@
                         app:icon="@drawable/ic_downloads"
                         app:iconGravity="textStart"
                         app:iconSize="18dp"
-                        app:iconTint="@color/text_on_accent" />
+                        app:iconTint="@color/btn_solid_text" />
                 </LinearLayout>
 
                 <!-- Progress & Status Row -->
@@ -259,7 +259,7 @@
                     android:paddingTop="8dp"
                     android:paddingEnd="12dp"
                     android:paddingBottom="8dp"
-                    android:textColor="@color/zorvex_error"
+                    android:textColor="@color/nexus_error"
                     android:textSize="13sp"
                     android:visibility="gone"
                     tools:text="Please paste a valid TikTok link."
@@ -317,7 +317,7 @@
                     android:layout_height="16dp"
                     android:contentDescription="@null"
                     android:src="@drawable/ic_image"
-                    app:tint="@color/zorvex_amber" />
+                    app:tint="@color/nexus_accent_cyan_bright" />
 
                 <TextView
                     android:layout_width="wrap_content"

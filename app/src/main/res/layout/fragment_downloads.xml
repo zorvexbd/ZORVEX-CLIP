@@ -68,7 +68,7 @@
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_all"
-                style="@style/Widget.Material3.Chip.Filter"
+                style="@style/Widget.Zorvex.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="48dp"
                 android:checked="true"
@@ -76,21 +76,21 @@
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_videos"
-                style="@style/Widget.Material3.Chip.Filter"
+                style="@style/Widget.Zorvex.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="48dp"
                 android:text="@string/filter_videos" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_images"
-                style="@style/Widget.Material3.Chip.Filter"
+                style="@style/Widget.Zorvex.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="48dp"
                 android:text="@string/filter_images" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_music"
-                style="@style/Widget.Material3.Chip.Filter"
+                style="@style/Widget.Zorvex.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="48dp"
                 android:text="@string/filter_music" />

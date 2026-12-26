@@ -53,7 +53,7 @@
                     android:ellipsize="end"
                     android:maxLines="1"
                     android:text="@string/snackbar_download_complete"
-                    android:textColor="@color/text_on_hero"
+                    android:textColor="@color/nexus_text_primary"
                     android:textSize="13.5sp"
                     android:textStyle="bold" />
 
@@ -64,7 +64,7 @@
                     android:layout_marginTop="1dp"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:textColor="@color/text_on_hero_secondary"
+                    android:textColor="@color/nexus_text_secondary"
                     android:textSize="12sp"
                     tools:text="Night Drive HD • 4.8 MB" />
             </LinearLayout>
@@ -91,7 +91,7 @@
                 android:contentDescription="@string/action_close"
                 android:padding="13dp"
                 android:src="@drawable/ic_close"
-                app:tint="@color/text_on_hero_secondary" />
+                app:tint="@color/nexus_text_secondary" />
         </LinearLayout>
 
         <!-- Auto-dismiss countdown progress strip -->

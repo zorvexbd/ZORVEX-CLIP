@@ -113,7 +113,7 @@ public class VideoAdapter extends RecyclerView.Adapter<VideoAdapter.VideoViewHol
                     .load(video.getCoverUrl())
                     .placeholder(R.drawable.img_music_vinyl)
                     .error(R.drawable.img_music_vinyl)
-                    .centerCrop()
+                    .fitCenter()
                     .into(binding.ivVideoCover);
 
             Glide.with(itemView.getContext())

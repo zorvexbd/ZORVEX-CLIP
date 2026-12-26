@@ -14,15 +14,14 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
-import androidx.core.view.WindowInsetsControllerCompat;
 
 import com.google.android.material.card.MaterialCardView;
 import com.zorvex.zorvexclip.R;
 import com.zorvex.zorvexclip.config.AppConfig;
 import com.zorvex.zorvexclip.databinding.ActivityPrivacyPolicyBinding;
 import com.zorvex.zorvexclip.utils.ExternalLinkManager;
+import com.zorvex.zorvexclip.utils.LanguageManager;
 
 /**
  * Dedicated Privacy Policy screen featuring a premium dark black UI, red section headings,
@@ -48,12 +47,7 @@ public class PrivacyPolicyActivity extends AppCompatActivity {
     }
 
     private void configureDarkSystemBars() {
-        WindowInsetsControllerCompat controller =
-                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
-        if (controller != null) {
-            controller.setAppearanceLightStatusBars(false);
-            controller.setAppearanceLightNavigationBars(false);
-        }
+        LanguageManager.applySystemBars(this);
     }
 
     private void applyWindowInsets() {

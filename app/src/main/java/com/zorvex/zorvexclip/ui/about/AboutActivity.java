@@ -7,15 +7,14 @@ import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
-import androidx.core.view.WindowInsetsControllerCompat;
 
 import com.zorvex.zorvexclip.BuildConfig;
 import com.zorvex.zorvexclip.R;
 import com.zorvex.zorvexclip.config.AppConfig;
 import com.zorvex.zorvexclip.databinding.ActivityAboutBinding;
 import com.zorvex.zorvexclip.utils.ExternalLinkManager;
+import com.zorvex.zorvexclip.utils.LanguageManager;
 
 /**
  * Professional About ZORVEX CLIP screen displaying brand identity, version, developer info,
@@ -40,12 +39,7 @@ public class AboutActivity extends AppCompatActivity {
     }
 
     private void configureDarkSystemBars() {
-        WindowInsetsControllerCompat controller =
-                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
-        if (controller != null) {
-            controller.setAppearanceLightStatusBars(false);
-            controller.setAppearanceLightNavigationBars(false);
-        }
+        LanguageManager.applySystemBars(this);
     }
 
     private void applyWindowInsets() {

@@ -87,7 +87,7 @@
                     android:layout_height="wrap_content"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:textColor="@color/text_on_hero"
+                    android:textColor="@color/nexus_text_primary"
                     android:textSize="14sp"
                     android:textStyle="bold"
                     tools:text="Original Sound - ZORVEX" />
@@ -98,7 +98,7 @@
                     android:layout_height="wrap_content"
                     android:ellipsize="end"
                     android:maxLines="1"
-                    android:textColor="@color/text_on_hero_secondary"
+                    android:textColor="@color/nexus_text_secondary"
                     android:textSize="12sp"
                     tools:text="Creator Audio" />
             </LinearLayout>
@@ -111,7 +111,7 @@
                 android:contentDescription="@string/cd_play_pause"
                 android:padding="12dp"
                 android:src="@drawable/ic_pause"
-                app:tint="@color/zorvex_cyan_bright" />
+                app:tint="@color/nexus_accent_cyan" />
 
             <ImageButton
                 android:id="@+id/mini_player_next"
@@ -121,19 +121,30 @@
                 android:contentDescription="@string/cd_next"
                 android:padding="12dp"
                 android:src="@drawable/ic_next"
-                app:tint="@color/text_on_hero" />
+                app:tint="@color/nexus_text_primary" />
         </LinearLayout>
     </com.zorvex.zorvexclip.ui.player.SwipeDismissCardView>
+
+    <!-- Subtle Top Divider for Bottom Navigation -->
+    <View
+        android:id="@+id/bottom_nav_divider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/nexus_divider"
+        app:layout_constraintBottom_toTopOf="@id/bottom_navigation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <!-- Bottom Navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottom_navigation"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:background="@color/bg_nav_bar"
+        android:background="@color/nexus_bg_secondary"
         app:itemActiveIndicatorStyle="@style/Widget.Zorvex.BottomNavIndicator"
-        app:itemIconTint="@color/nav_item_tint"
-        app:itemTextColor="@color/nav_item_tint"
+        app:itemIconTint="@color/nav_item_icon_tint"
+        app:itemRippleColor="@color/nexus_ripple_cyan"
+        app:itemTextColor="@color/nav_item_text_tint"
         app:labelVisibilityMode="labeled"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

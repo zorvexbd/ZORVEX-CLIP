@@ -1,43 +1,88 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Brand Accents -->
-    <color name="zorvex_cyan">#0097B2</color>
-    <color name="zorvex_cyan_bright">#00E5FF</color>
-    <color name="zorvex_cyan_soft">#1A0097B2</color>
-    <color name="zorvex_coral">#E62254</color>
-    <color name="zorvex_coral_bright">#FF2E63</color>
-    <color name="zorvex_coral_soft">#1AE62254</color>
-    <color name="zorvex_emerald">#0EA968</color>
-    <color name="zorvex_amber">#D98A00</color>
-    <color name="zorvex_error">#D92D4E</color>
+    <!-- ========================================================== -->
+    <!-- ZORVEX CLIP — Light Nexus Palette (Day Mode)                -->
+    <!-- Clean light surfaces with signature Red + Cyan accents      -->
+    <!-- ========================================================== -->
 
-    <!-- Light Theme Surfaces -->
-    <color name="bg_screen">#F3F6FB</color>
-    <color name="bg_surface">#FFFFFF</color>
-    <color name="bg_surface_elevated">#E9EFF8</color>
-    <color name="bg_input">#EEF3FA</color>
-    <color name="bg_nav_bar">#FFFFFF</color>
-    <color name="bg_mini_player">#10172A</color>
-    <color name="stroke_subtle">#D8E1EE</color>
+    <!-- Core Surfaces & Backgrounds (Light Mode) -->
+    <color name="nexus_bg_primary">#F4F6FA</color>
+    <color name="nexus_bg_secondary">#FFFFFF</color>
+    <color name="nexus_card_bg">#FFFFFF</color>
+    <color name="nexus_card_elevated">#E8EDF5</color>
+    <color name="nexus_divider">#D3DBE8</color>
 
-    <!-- Text Colors -->
-    <color name="text_primary">#0E1525</color>
-    <color name="text_secondary">#4C5B76</color>
-    <color name="text_tertiary">#7A88A1</color>
-    <color name="text_on_accent">#FFFFFF</color>
+    <!-- Core Accents (Tuned for crisp contrast on light surfaces) -->
+    <color name="nexus_accent_red">#E6223B</color>
+    <color name="nexus_accent_red_pressed">#C4182F</color>
+    <color name="nexus_accent_red_soft">#1AE6223B</color>
+    <color name="nexus_accent_cyan">#0097A7</color>
+    <color name="nexus_accent_cyan_bright">#00B8C8</color>
+    <color name="nexus_accent_cyan_pressed">#007E8C</color>
+    <color name="nexus_accent_cyan_soft">#1A0097A7</color>
+
+    <!-- Typography (High contrast dark text on light surfaces) -->
+    <color name="nexus_text_primary">#0B0F19</color>
+    <color name="nexus_text_secondary">#4A5568</color>
+    <color name="nexus_text_muted">#718096</color>
+    <color name="nexus_text_on_accent">#FFFFFF</color>
+
+    <!-- Fixed Dark Media/Hero Surfaces (legible in both Light & Dark) -->
+    <color name="nexus_player_bg">#0B0F19</color>
+    <color name="nexus_player_bar">#E6111621</color>
+    <color name="nexus_overlay_dark">#CC0B0F19</color>
+    <color name="nexus_overlay_bar">#E6111621</color>
+    <color name="nexus_hero_scrim_start">#EB0B0F19</color>
+    <color name="nexus_hero_scrim_center">#B80B0F19</color>
+    <color name="nexus_hero_scrim_end">#380B0F19</color>
+
+    <!-- Semantic Status -->
+    <color name="nexus_success">#16A36E</color>
+    <color name="nexus_success_soft">#1F16A36E</color>
+    <color name="nexus_error">#E53545</color>
+    <color name="nexus_error_soft">#1AE53545</color>
+    <color name="nexus_btn_disabled">#CBD5E1</color>
+
+    <!-- Ripples -->
+    <color name="nexus_ripple_cyan">#280097A7</color>
+    <color name="nexus_ripple_red">#28E6223B</color>
+
+    <!-- Legacy Alias Tokens -->
+    <color name="zorvex_cyan">@color/nexus_accent_cyan</color>
+    <color name="zorvex_cyan_bright">@color/nexus_accent_cyan_bright</color>
+    <color name="zorvex_cyan_soft">@color/nexus_accent_cyan_soft</color>
+    <color name="zorvex_coral">@color/nexus_accent_red</color>
+    <color name="zorvex_coral_bright">@color/nexus_accent_red</color>
+    <color name="zorvex_coral_soft">@color/nexus_accent_red_soft</color>
+    <color name="zorvex_emerald">@color/nexus_success</color>
+    <color name="zorvex_amber">@color/nexus_accent_cyan</color>
+    <color name="zorvex_error">@color/nexus_error</color>
+
+    <color name="bg_screen">@color/nexus_bg_primary</color>
+    <color name="bg_surface">@color/nexus_card_bg</color>
+    <color name="bg_surface_elevated">@color/nexus_card_elevated</color>
+    <color name="bg_input">@color/nexus_card_elevated</color>
+    <color name="bg_nav_bar">@color/nexus_bg_secondary</color>
+    <color name="bg_mini_player">@color/nexus_card_elevated</color>
+    <color name="stroke_subtle">@color/nexus_divider</color>
+
+    <color name="text_primary">@color/nexus_text_primary</color>
+    <color name="text_secondary">@color/nexus_text_secondary</color>
+    <color name="text_tertiary">@color/nexus_text_muted</color>
+    <color name="text_on_accent">@color/nexus_text_on_accent</color>
     <color name="text_on_hero">#FFFFFF</color>
-    <color name="text_on_hero_secondary">#D5E2F5</color>
+    <color name="text_on_hero_secondary">#D6E0EE</color>
 
     <!-- Launcher Icon -->
-    <color name="ic_launcher_bg">#0B0F1A</color>
+    <color name="ic_launcher_bg">#0B0F19</color>
 
-    <!-- About & Privacy Policy Premium Dark/Red Palette -->
-    <color name="brand_red">#FF2E4D</color>
-    <color name="brand_red_soft">#22FF2E4D</color>
-    <color name="brand_black">#050608</color>
-    <color name="brand_card_dark">#111319</color>
-    <color name="brand_card_stroke">#242836</color>
-    <color name="brand_text_white">#FFFFFF</color>
-    <color name="brand_text_gray">#B8C0D0</color>
-    <color name="brand_text_muted">#7E879C</color>
+    <!-- About & Privacy Policy Aliases (adapt cleanly to Day/Night) -->
+    <color name="brand_red">@color/nexus_accent_red</color>
+    <color name="brand_red_soft">@color/nexus_accent_red_soft</color>
+    <color name="brand_black">@color/nexus_bg_primary</color>
+    <color name="brand_card_dark">@color/nexus_card_bg</color>
+    <color name="brand_card_stroke">@color/nexus_divider</color>
+    <color name="brand_text_white">@color/nexus_text_primary</color>
+    <color name="brand_text_gray">@color/nexus_text_secondary</color>
+    <color name="brand_text_muted">@color/nexus_text_muted</color>
 </resources>

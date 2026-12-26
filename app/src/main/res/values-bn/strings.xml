@@ -282,4 +282,10 @@
     <!-- Animated Download Complete Snackbar -->
     <string name="snackbar_download_complete">ডাউনলোড সম্পন্ন হয়েছে</string>
     <string name="snackbar_download_complete_meta">%1$s • %2$s</string>
+
+    <!-- Exit Confirmation Dialog -->
+    <string name="exit_dialog_title">ZORVEX CLIP থেকে বের হবেন?</string>
+    <string name="exit_dialog_message">আপনি কি নিশ্চিত যে অ্যাপটি বন্ধ করতে চান?</string>
+    <string name="exit_dialog_cancel">বাতিল</string>
+    <string name="exit_dialog_confirm">বের হন</string>
 </resources>

@@ -176,14 +176,14 @@
                         android:layout_marginTop="8dp"
                         android:text="@string/connect_website"
                         android:textAllCaps="false"
-                        android:textColor="@color/brand_text_white"
+                        android:textColor="@color/nexus_text_on_accent"
                         android:textStyle="bold"
                         app:backgroundTint="@color/brand_red"
                         app:cornerRadius="12dp"
                         app:icon="@drawable/ic_globe"
                         app:iconGravity="textStart"
                         app:iconSize="18dp"
-                        app:iconTint="@color/brand_text_white" />
+                        app:iconTint="@color/nexus_text_on_accent" />
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btn_privacy_email"

@@ -1,10 +1,14 @@
 package com.zorvex.zorvexclip.utils;
 
+import android.app.Activity;
 import android.content.Context;
 import android.content.SharedPreferences;
+import android.content.res.Configuration;
 
 import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.os.LocaleListCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 
 /**
  * Manages application language (English / Bengali) and theme/download preferences.
@@ -84,5 +88,23 @@ public final class LanguageManager {
 
     public static void setPreferHd(Context context, boolean preferHd) {
         getPrefs(context).edit().putBoolean(KEY_PREFER_HD, preferHd).apply();
+    }
+
+    public static boolean isNightModeActive(Context context) {
+        int uiMode = context.getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
+        return uiMode == Configuration.UI_MODE_NIGHT_YES;
+    }
+
+    public static void applySystemBars(Activity activity) {
+        if (activity == null || activity.getWindow() == null) {
+            return;
+        }
+        boolean useLightBars = !isNightModeActive(activity);
+        WindowInsetsControllerCompat controller =
+                WindowCompat.getInsetsController(activity.getWindow(), activity.getWindow().getDecorView());
+        if (controller != null) {
+            controller.setAppearanceLightStatusBars(useLightBars);
+            controller.setAppearanceLightNavigationBars(useLightBars);
+        }
     }
 }

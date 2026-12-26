@@ -12,7 +12,9 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 import androidx.media3.common.MediaItem;
 import androidx.media3.common.PlaybackException;
 import androidx.media3.common.Player;
@@ -88,6 +90,7 @@ public class VideoPlayerActivity extends AppCompatActivity {
 
         repository = TikTokRepository.getInstance(this);
         readExtras();
+        configureDarkSystemBars();
         applyWindowInsets();
         setupUi();
         initializePlayer();
@@ -108,6 +111,15 @@ public class VideoPlayerActivity extends AppCompatActivity {
         Object serializable = intent.getSerializableExtra(EXTRA_VIDEO_MODEL);
         if (serializable instanceof VideoModel) {
             videoModel = (VideoModel) serializable;
+        }
+    }
+
+    private void configureDarkSystemBars() {
+        WindowInsetsControllerCompat controller =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        if (controller != null) {
+            controller.setAppearanceLightStatusBars(false);
+            controller.setAppearanceLightNavigationBars(false);
         }
     }
 

@@ -6,9 +6,7 @@ import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
-import androidx.core.view.WindowInsetsControllerCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 
 import com.zorvex.zorvexclip.R;
@@ -16,6 +14,7 @@ import com.zorvex.zorvexclip.config.AppConfig;
 import com.zorvex.zorvexclip.data.model.SocialMediaModel;
 import com.zorvex.zorvexclip.databinding.ActivitySocialMediaBinding;
 import com.zorvex.zorvexclip.utils.ExternalLinkManager;
+import com.zorvex.zorvexclip.utils.LanguageManager;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -43,12 +42,7 @@ public class SocialMediaActivity extends AppCompatActivity {
     }
 
     private void configureDarkSystemBars() {
-        WindowInsetsControllerCompat controller =
-                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
-        if (controller != null) {
-            controller.setAppearanceLightStatusBars(false);
-            controller.setAppearanceLightNavigationBars(false);
-        }
+        LanguageManager.applySystemBars(this);
     }
 
     private void applyWindowInsets() {

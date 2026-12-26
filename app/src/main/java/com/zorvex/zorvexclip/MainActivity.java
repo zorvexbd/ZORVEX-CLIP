@@ -1,18 +1,24 @@
 package com.zorvex.zorvexclip;
 
 import android.Manifest;
+import android.app.Dialog;
 import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.graphics.Color;
+import android.graphics.drawable.ColorDrawable;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.view.HapticFeedbackConstants;
 import android.view.View;
+import android.view.ViewGroup;
+import android.view.Window;
 import android.view.animation.AccelerateInterpolator;
 import android.view.animation.OvershootInterpolator;
 
 import androidx.activity.EdgeToEdge;
+import androidx.activity.OnBackPressedCallback;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
@@ -30,10 +36,12 @@ import com.zorvex.zorvexclip.data.model.DownloadItem;
 import com.zorvex.zorvexclip.data.model.MusicModel;
 import com.zorvex.zorvexclip.data.repository.TikTokRepository;
 import com.zorvex.zorvexclip.databinding.ActivityMainBinding;
+import com.zorvex.zorvexclip.databinding.DialogExitAppBinding;
 import com.zorvex.zorvexclip.player.MusicPlayerManager;
 import com.zorvex.zorvexclip.ui.home.HomeViewModel;
 import com.zorvex.zorvexclip.ui.player.ImageViewerActivity;
 import com.zorvex.zorvexclip.ui.player.VideoPlayerActivity;
+import com.zorvex.zorvexclip.utils.LanguageManager;
 import com.zorvex.zorvexclip.utils.StorageUtils;
 
 import java.util.ArrayList;
@@ -55,6 +63,7 @@ public class MainActivity extends AppCompatActivity {
     private HomeViewModel homeViewModel;
     private final Handler snackbarHandler = new Handler(Looper.getMainLooper());
     private final Runnable hideSnackbarRunnable = this::hideDownloadCompleteSnackbar;
+    private Dialog exitDialog;
 
     private final ActivityResultLauncher<String> notificationPermissionLauncher =
             registerForActivityResult(new ActivityResultContracts.RequestPermission(), granted -> {
@@ -73,8 +82,10 @@ public class MainActivity extends AppCompatActivity {
         repository = TikTokRepository.getInstance(this);
         homeViewModel = new ViewModelProvider(this).get(HomeViewModel.class);
 
+        configureDarkSystemBars();
         applyWindowInsets();
         setupNavigation();
+        setupBackPressDialog();
         setupMiniPlayer();
         setupDownloadCompleteObserver();
         requestNotificationPermissionIfNeeded();
@@ -86,6 +97,10 @@ public class MainActivity extends AppCompatActivity {
         super.onNewIntent(intent);
         setIntent(intent);
         handleIncomingIntent(intent);
+    }
+
+    private void configureDarkSystemBars() {
+        LanguageManager.applySystemBars(this);
     }
 
     private void applyWindowInsets() {
@@ -109,6 +124,56 @@ public class MainActivity extends AppCompatActivity {
                 updateMiniPlayerVisibility(destination.getId());
             });
         }
+    }
+
+    private void setupBackPressDialog() {
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                if (navController != null
+                        && navController.getCurrentDestination() != null
+                        && navController.getCurrentDestination().getId() != R.id.navigation_home) {
+                    openHomeTab();
+                    return;
+                }
+                showExitConfirmationDialog();
+            }
+        });
+    }
+
+    private void showExitConfirmationDialog() {
+        if (isFinishing() || isDestroyed()) {
+            return;
+        }
+        if (exitDialog != null && exitDialog.isShowing()) {
+            return;
+        }
+
+        Dialog dialog = new Dialog(this);
+        dialog.requestWindowFeature(Window.FEATURE_NO_TITLE);
+        DialogExitAppBinding dialogBinding = DialogExitAppBinding.inflate(getLayoutInflater());
+        dialog.setContentView(dialogBinding.getRoot());
+
+        if (dialog.getWindow() != null) {
+            dialog.getWindow().setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+            int maxWidth = Math.round(380f * getResources().getDisplayMetrics().density);
+            int screenWidth = (int) (getResources().getDisplayMetrics().widthPixels * 0.88f);
+            dialog.getWindow().setLayout(Math.min(screenWidth, maxWidth), ViewGroup.LayoutParams.WRAP_CONTENT);
+        }
+
+        dialogBinding.btnExitCancel.setOnClickListener(v -> dialog.dismiss());
+        dialogBinding.btnExitConfirm.setOnClickListener(v -> {
+            dialog.dismiss();
+            finish();
+        });
+        dialog.setOnDismissListener(d -> {
+            if (exitDialog == dialog) {
+                exitDialog = null;
+            }
+        });
+
+        exitDialog = dialog;
+        dialog.show();
     }
 
     private void setupMiniPlayer() {
@@ -345,6 +410,10 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onDestroy() {
         snackbarHandler.removeCallbacks(hideSnackbarRunnable);
+        if (exitDialog != null && exitDialog.isShowing()) {
+            exitDialog.dismiss();
+        }
+        exitDialog = null;
         super.onDestroy();
     }
 }

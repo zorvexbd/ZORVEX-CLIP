@@ -71,6 +71,6 @@
             app:icon="@drawable/ic_image"
             app:iconGravity="textStart"
             app:iconSize="18dp"
-            app:iconTint="@color/text_on_accent" />
+            app:iconTint="@color/btn_solid_text" />
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

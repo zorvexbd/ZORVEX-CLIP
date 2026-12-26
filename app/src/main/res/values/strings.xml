@@ -282,4 +282,10 @@
     <!-- Animated Download Complete Snackbar -->
     <string name="snackbar_download_complete">Download complete</string>
     <string name="snackbar_download_complete_meta">%1$s • %2$s</string>
+
+    <!-- Exit Confirmation Dialog -->
+    <string name="exit_dialog_title">Exit ZORVEX CLIP?</string>
+    <string name="exit_dialog_message">Are you sure you want to close the app?</string>
+    <string name="exit_dialog_cancel">Cancel</string>
+    <string name="exit_dialog_confirm">Exit</string>
 </resources>

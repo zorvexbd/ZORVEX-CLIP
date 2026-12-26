@@ -5,7 +5,7 @@
     android:id="@+id/root_video_player"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#000000"
+    android:background="@color/nexus_player_bg"
     tools:context=".ui.player.VideoPlayerActivity">
 
     <!-- Media3 ExoPlayer Surface -->
@@ -59,7 +59,7 @@
         android:id="@+id/top_bar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:background="#E60B0F1A"
+        android:background="@color/nexus_player_bar"
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingStart="4dp"
@@ -127,7 +127,7 @@
         android:id="@+id/bottom_action_bar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:background="#E60B0F1A"
+        android:background="@color/nexus_player_bar"
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingStart="12dp"
@@ -149,7 +149,7 @@
             app:icon="@drawable/ic_image"
             app:iconGravity="textStart"
             app:iconSize="18dp"
-            app:iconTint="@color/zorvex_amber" />
+            app:iconTint="@color/nexus_accent_cyan_bright" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_player_download_video"
@@ -162,7 +162,7 @@
             app:icon="@drawable/ic_downloads"
             app:iconGravity="textStart"
             app:iconSize="18dp"
-            app:iconTint="@color/text_on_accent" />
+            app:iconTint="@color/btn_solid_text" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
